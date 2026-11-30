@@ -1,0 +1,14 @@
+nltk
+notebook
+numpy
+pandas
+tqdm
+transformers
+newsapi-python
+newsdataapi
+pathtools
+pyyaml
+scikit-learn
+scipy
+torch
+wandb
